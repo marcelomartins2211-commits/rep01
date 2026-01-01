@@ -1,0 +1,79 @@
+:root {
+  /* Brand Colors - Dark Theme */
+  --primary-green: #00e000;
+  /* Neon Green for big titles */
+  --primary-light: #33ff33;
+  --accent-gold: #fbbf24;
+  /* Yellow/Gold for highlights */
+  --accent-blue: #0033cc;
+
+  /* Backgrounds */
+  --background: #000c24;
+  /* Deep Blue Background */
+  --surface: #001533;
+  /* Slightly lighter blue for cards */
+  --accent-surface: #002244;
+
+  /* Text */
+  --text-main: #ffffff;
+  /* White text for readability on dark */
+  --text-secondary: #e2e8f0;
+  /* Light gray for secondary text */
+  --text-highlight: #ffdd00;
+  /* Yellow text highlight */
+
+  --border: #1e3a8a;
+  /* Blue border */
+
+  /* Spacing & UI */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 16px;
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.5);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.5);
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: var(--background);
+  color: var(--text-main);
+  background-image:
+    radial-gradient(circle at 50% 0%, #002664 0%, var(--background) 70%),
+    url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%231e3a8a' fill-opacity='0.1'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zzM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  line-height: 1.2;
+  font-weight: 700;
+  color: var(--primary-green);
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  font-family: inherit;
+}
+
+input,
+button {
+  font-size: 1rem;
+}

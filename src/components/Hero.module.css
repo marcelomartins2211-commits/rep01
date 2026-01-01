@@ -1,0 +1,84 @@
+.hero {
+    padding: 3rem 1.5rem;
+    background: transparent;
+    text-align: center;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.logos {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    margin-bottom: 2.5rem;
+    flex-wrap: wrap;
+    /* Invert logo brightness if needed, or assume they are compatible */
+    filter: drop-shadow(0 0 8px rgba(255, 255, 255, 0.2));
+}
+
+.divider {
+    width: 1px;
+    height: 40px;
+    background-color: rgba(255, 255, 255, 0.2);
+    display: none;
+}
+
+@media (min-width: 640px) {
+    .divider {
+        display: block;
+    }
+}
+
+.title {
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+    color: var(--text-main);
+    text-transform: uppercase;
+}
+
+.highlight {
+    color: var(--primary-green);
+    /* Neon Green */
+    font-weight: 800;
+    text-shadow: 0 0 15px rgba(0, 255, 0, 0.4);
+}
+
+.subtitle {
+    font-size: 1.1rem;
+    color: var(--text-secondary);
+    line-height: 1.6;
+    margin-bottom: 2rem;
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.badges {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--text-main);
+}
+
+.badge {
+    background: rgba(0, 255, 0, 0.1);
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    border: 1px solid var(--primary-green);
+    box-shadow: 0 0 10px rgba(0, 255, 0, 0.1);
+}
+
+.check {
+    color: var(--accent-gold);
+    font-weight: 800;
+}
